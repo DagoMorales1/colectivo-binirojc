@@ -1,0 +1,39 @@
+/* Escuela Comunitaria del Idioma Brunca
+   Overrides del design-system para tono pedagógico */
+
+:root {
+  --hero-bg: var(--teal);
+  --hero-text: var(--blanco-hueso);
+  --accent: var(--purpura);
+  --header-bg: var(--teal-oscuro);
+}
+
+.hero-escuela {
+  background-color: var(--teal);
+}
+
+.hero-escuela::after {
+  background: linear-gradient(90deg, var(--teal), var(--purpura), var(--teal));
+}
+
+.tag-escuela {
+  background: var(--purpura);
+  color: var(--blanco-hueso);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  display: inline-block;
+}
+
+.leccion {
+  border-left: 4px solid var(--teal);
+  padding-left: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.leccion h3 {
+  color: var(--teal-oscuro);
+}

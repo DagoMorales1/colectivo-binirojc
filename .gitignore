@@ -1,0 +1,19 @@
+# Source files (not published)
+brand/
+redes/
+web/
+proyectos/
+sistema/
+
+# OS files
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# Export test files
+test_*.svg
+test_*.png
+
+# Inkscape exports
+*.pdf

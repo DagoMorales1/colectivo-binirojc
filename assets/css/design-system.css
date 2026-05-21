@@ -1,0 +1,325 @@
+/* ============================================
+   DESIGN SYSTEM — Colectivo Bin̈í Rojc
+   Basado en identidad visual existente
+   Tipografía: Nunito · Colores: púrpura, teal, crema
+   ============================================ */
+
+:root {
+  --purpura: #7D4A97;
+  --purpura-oscuro: #5C2E72;
+  --teal: #70A0C0;
+  --teal-oscuro: #4B7896;
+  --crema: #ECE3D0;
+  --blanco-hueso: #FAF7F2;
+  --marron: #421E11;
+  --marron-claro: #6B3A24;
+  --gris: #D5CBB9;
+  --gris-oscuro: #A09583;
+
+  --font: 'Nunito', 'Segoe UI', sans-serif;
+
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 2rem;
+  --space-xl: 4rem;
+
+  --radius: 6px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font);
+  font-weight: 400;
+  color: var(--marron);
+  background-color: var(--crema);
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--purpura);
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.2rem; }
+
+p { margin-bottom: var(--space-md); }
+
+a {
+  color: var(--teal);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--purpura);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+}
+
+.site-header {
+  background-color: var(--purpura);
+  padding: var(--space-md) 0;
+  border-bottom: 3px solid var(--teal);
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.site-title {
+  font-family: var(--font);
+  font-weight: 900;
+  font-size: 1.4rem;
+  color: var(--blanco-hueso);
+  text-decoration: none;
+  letter-spacing: -0.02em;
+}
+
+.site-subtitle {
+  font-size: 0.75rem;
+  color: var(--crema);
+  opacity: 0.8;
+  display: block;
+  font-weight: 400;
+}
+
+.site-logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.site-logo {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  gap: var(--space-lg);
+}
+
+.nav-list a {
+  color: var(--blanco-hueso);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.9;
+}
+
+.nav-list a:hover {
+  opacity: 1;
+  color: var(--crema);
+}
+
+.hero {
+  padding: var(--space-xl) 0;
+  background-color: var(--purpura);
+  color: var(--blanco-hueso);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--purpura), var(--teal), var(--purpura));
+}
+
+.hero h1 {
+  color: var(--blanco-hueso);
+  font-weight: 900;
+  font-size: 3rem;
+  margin-bottom: var(--space-md);
+}
+
+.hero p {
+  font-size: 1.15rem;
+  color: var(--crema);
+  opacity: 0.9;
+  max-width: 600px;
+  margin: 0 auto var(--space-lg);
+  font-weight: 400;
+}
+
+.hero-tag {
+  display: inline-block;
+  background: var(--teal);
+  color: var(--blanco-hueso);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.25rem 1rem;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-md);
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.8rem;
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-primary {
+  background-color: var(--teal);
+  color: var(--blanco-hueso);
+}
+
+.btn-primary:hover {
+  background-color: var(--teal-oscuro);
+  color: var(--blanco-hueso);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--blanco-hueso);
+  border: 2px solid var(--blanco-hueso);
+}
+
+.btn-secondary:hover {
+  background-color: var(--blanco-hueso);
+  color: var(--purpura);
+}
+
+.section {
+  padding: var(--space-xl) 0;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+  font-weight: 900;
+}
+
+.section-light {
+  background-color: var(--blanco-hueso);
+}
+
+.section-dark {
+  background-color: var(--purpura);
+  color: var(--blanco-hueso);
+}
+
+.section-dark .section-title {
+  color: var(--blanco-hueso);
+}
+
+.section-dark p {
+  color: var(--crema);
+}
+
+.section-accent {
+  background-color: var(--teal);
+  color: var(--blanco-hueso);
+}
+
+.section-accent .section-title {
+  color: var(--blanco-hueso);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-lg);
+}
+
+.card {
+  background-color: var(--blanco-hueso);
+  border: 1px solid var(--gris);
+  padding: var(--space-lg);
+  border-radius: var(--radius);
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 2px 12px rgba(153, 91, 159, 0.1);
+}
+
+.card h3 {
+  margin-bottom: var(--space-sm);
+  font-weight: 800;
+}
+
+.card .tag {
+  display: inline-block;
+  background: var(--purpura);
+  color: var(--blanco-hueso);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.15rem 0.6rem;
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: var(--space-sm);
+}
+
+.card .tag.teal {
+  background: var(--teal);
+}
+
+.site-footer {
+  background-color: var(--marron);
+  color: var(--crema);
+  text-align: center;
+  padding: var(--space-lg) 0;
+  font-size: 0.85rem;
+}
+
+.site-footer a {
+  color: var(--teal);
+}
+
+.text-center { text-align: center; }
+.mt-lg { margin-top: var(--space-lg); }
+.mb-lg { margin-bottom: var(--space-lg); }
+
+@media (max-width: 768px) {
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.5rem; }
+  .hero h1 { font-size: 2rem; }
+  .site-header .container { flex-direction: column; }
+  .nav-list { flex-wrap: wrap; justify-content: center; gap: var(--space-md); }
+}
